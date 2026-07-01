@@ -11,8 +11,8 @@ rule or the reasoning. The broken rule and reasoning are advisory; the **verdict
 
 The unclear case defaults to **`violation`** — a conservative, fail-closed stance for advertising compliance.
 
-- **Contract (Bradbury, chain 4221):** `DEPLOY_PENDING`
-- **Explorer:** https://explorer-bradbury.genlayer.com/contract/DEPLOY_PENDING
+- **Contract (Bradbury, chain 4221):** `0x72E1Eb96bFe1f78711b52980cbe09176aA66aC90`
+- **Explorer:** https://explorer-bradbury.genlayer.com/contract/0x72E1Eb96bFe1f78711b52980cbe09176aA66aC90
 
 ---
 
@@ -72,5 +72,5 @@ normalized default).
 genlayer deploy --contract contracts/ad_audit.py
 ```
 
-After deployment, replace the `DEPLOY_PENDING` placeholders (here and in `.env.example`) with the deployed
+After deployment, replace the `0x72E1Eb96bFe1f78711b52980cbe09176aA66aC90` placeholders (here and in `.env.example`) with the deployed
 contract address.
